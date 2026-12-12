@@ -1,0 +1,9 @@
+{
+  "claim_id": "2605.16208/table-1",
+  "reported": 0.0282,
+  "measured": 0.0284,
+  "tolerance": 0.0139,
+  "entrypoint": "code/modal_app.py",
+  "hardware": "Modal CPU (cpu=1)",
+  "runtime_min": 28
+}
